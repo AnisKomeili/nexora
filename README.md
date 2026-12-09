@@ -65,7 +65,7 @@ nexora/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/AnisKomeili/nexora.git
+git clone https://github.com/AnisKomeili/nexora
 cd nexora
 
 # frontend dependencies
