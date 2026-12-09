@@ -1,0 +1,60 @@
+
+@import "tailwindcss";
+
+/* ==============================
+   NEXORA BRAND IDENTITY
+============================== */
+
+@theme {
+  --color-brand-charcoal: #202525;
+  --color-brand-petrol: #56747B;
+  --color-brand-ivory: #F5F5F3;
+  --color-brand-bronze: #B69A70;
+  --color-brand-muted: #777777;
+  --color-brand-border: #E6E5E1;
+
+  --font-sans: Arial, sans-serif;
+  }
+
+/* ==============================
+   GLOBAL STYLES
+============================== */
+
+:root {
+  --brand-charcoal: #202525;
+  --brand-petrol: #56747B;
+  --brand-ivory: #F5F5F3;
+  --brand-bronze: #B69A70;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--brand-ivory);
+  color: var(--brand-charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Text Selection */
+
+::selection {
+  background-color: var(--brand-petrol);
+  color: #FFFFFF;
+}
+
+/* Image Rendering */
+
+img {
+  display: block;
+  max-width: 100%;
+}
